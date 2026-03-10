@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: customer-experience
+  description: Frontend apps and customer-facing services — portals, mobile apps, and ordering flows
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+spec:
+  owner: group:portal-interview/team-triple-d

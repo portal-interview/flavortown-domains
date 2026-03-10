@@ -1,0 +1,5 @@
+site_name: Data and Analytics
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core

@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: kitchen-operations
+  description: Backend services powering the kitchen — order fulfillment, cooking workflows, and kitchen display systems
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+spec:
+  owner: group:portal-interview/team-grill
