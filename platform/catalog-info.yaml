@@ -6,4 +6,4 @@ metadata:
   annotations:
     backstage.io/techdocs-ref: dir:.
 spec:
-  owner: group:portal-interview/team-sauce
+  owner: group:default/team-sauce
